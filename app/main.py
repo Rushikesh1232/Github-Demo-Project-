@@ -24,4 +24,4 @@ def predict(area: float, bedrooms: int, age: int):
     prediction = model.predict(input_data)
     
     # Return result
-    return {"predicted_price": prediction[0]}
+    return {"predicted_prices": prediction[0]}
